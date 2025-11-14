@@ -1,0 +1,581 @@
+:root {
+  --primary: #ffd700;
+  --bg: rgb(0, 0, 0);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: #fff;
+}
+
+/* Loader */
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f7f9fb;
+  transition: opacity 5s, visibility 2s;
+  z-index: 99999;
+}
+
+.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader::after {
+  content: "";
+  width: 75px;
+  height: 75px;
+  border: 15px solid #dddddd;
+  border-top-color: #7446f5;
+  border-radius: 50%;
+  animation: loading 0.75s ease infinite;
+}
+
+@keyframes loading {
+  from {
+    transform: rotate(0turn);
+  }
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.7rem 7%;
+  background-color: #598234;
+  border-bottom: 1.5px solid #000000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .navbar-logo {
+  font-size: 2.2rem;
+  font-style: italic;
+  font-weight: 800;
+  color: #ffff00;
+}
+
+.navbar .navbar-logo span {
+  color: #fff;
+}
+
+.navbar .navbar-nav a {
+  color: rgb(255, 255, 255);
+  display: inline-block;
+  font-size: 1rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.1rem solid var(--primary);
+  transform: scaleX(0);
+  transition: 0.2s linear;
+}
+
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.navbar .navbar-nav .logout {
+  padding: 0.2rem 2.5rem;
+  border-radius: 0.7rem;
+  background-color: #68829e;
+  font-size: 1.5rem;
+  font-family: "lumanosimo";
+}
+
+.navbar .navbar-nav .logout:hover {
+  background-color: red;
+}
+
+.navbar .navbar-nav .logout::after {
+  border-bottom: 0;
+}
+
+/* Home */
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../img/utama.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.home::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 30%;
+  bottom: 0;
+  background: linear-gradient(
+    0deg,
+    rgb(1, 1, 3, 1) 10%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.home .content {
+  padding: 8rem 5%;
+  max-width: 100%;
+}
+
+.home .content h1 {
+  font-size: 5rem;
+  color: #98dbc6;
+  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+  line-height: 1.2;
+}
+
+.home .content h1 span {
+  color: #5bc8ac;
+}
+
+.home .content p {
+  color: rgb(255, 255, 255);
+  font-size: 2rem;
+  padding-left: 21%;
+  line-height: 0.5;
+  font-weight: 500;
+  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+  margin-top: 2rem;
+}
+
+.home .content .swiper {
+  width: 39rem;
+  margin: auto;
+  overflow: hidden;
+  /* overflow-x: scroll; */
+  scroll-snap-type: x mandatory;
+  margin-top: 2rem;
+  height: 26rem;
+}
+
+.home .content .swiper .gambar-utama {
+  padding: 3rem 2rem;
+  display: flex;
+  scroll-snap-align: center;
+}
+
+.home .content .swiper .gambar-utama img {
+  height: 22rem;
+  border-radius: 1rem;
+}
+
+#slide-1:target ~ .gambar-utama {
+  margin-left: -34px;
+  transition: 1s;
+}
+
+#slide-2:target ~ .gambar-utama {
+  margin-left: -658px;
+  transition: 1s;
+}
+
+#slide-3:target ~ .gambar-utama {
+  margin-left: -1285px;
+  transition: 1s;
+}
+
+.home .content .swiper .navigation a {
+  display: inline-block;
+  height: 25px;
+  width: 25px;
+  background-color: gray;
+  font-size: 0;
+  border-radius: 50%;
+  margin: 5px;
+  transition: 0.5s;
+}
+
+.home .content .swiper .navigation a:hover {
+  background-color: #000000;
+}
+
+.home .content .swiper .navigation {
+  position: relative;
+  text-align: center;
+  top: -6.5rem;
+}
+
+/* Tayangan Saat ini */
+.saat-ini {
+  padding: 8rem 7% 1.4rem;
+}
+
+.saat-ini h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 3rem;
+  margin-bottom: 1rem;
+}
+
+.saat-ini h2 span {
+  color: red;
+}
+
+.saat-ini p {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 70rem;
+  margin: auto;
+  font-weight: 380;
+  line-height: 1.7;
+}
+
+.cards {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.card {
+  margin-right: 35px;
+  margin-top: 50px;
+  background-color: #fff;
+  width: 35%;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+  width: 100%;
+  height: 300px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  visibility: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.card-img-hover {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: absolute;
+  height: 300px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  top: 0;
+  transition: 0.2s all ease-out;
+}
+
+.deskripsi {
+  color: #000000;
+  font-size: 1rem;
+  margin-left: 10px;
+  margin-right: 10px;
+  text-align: justify;
+  position: relative;
+  top: -10rem;
+  display: none;
+  font-weight: 510;
+}
+
+.card:hover .card-img-hover {
+  height: 100%;
+  opacity: 0.5;
+}
+
+.card:hover .deskripsi {
+  display: flex;
+}
+
+.card:hover {
+  box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1);
+  transform: scale(1.1, 1.1);
+}
+
+.card-info {
+  z-index: 2;
+  color: #000000;
+  background-color: #fff;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding: 16px 24px 24px 24px;
+}
+
+.card-price {
+  font-family: "raleway";
+  font-size: 1.2rem;
+}
+
+.card-title {
+  font-size: 2rem;
+  padding-top: 0.8rem;
+  font-family: "lumanosimo", Courier, monospace;
+}
+
+.card-title span {
+  font-size: 1.5rem;
+}
+
+.card:hover .card-info {
+  background-color: transparent;
+  position: relative;
+}
+
+.card-info .star {
+  font-size: 1.5rem;
+  padding-top: 0.5rem;
+  color: #ffd700;
+}
+
+.card-info-hover {
+  position: absolute;
+  padding: 16px;
+  width: 100%;
+  opacity: 0;
+  top: 0;
+}
+
+.card:hover .card-info-hover {
+  opacity: 1;
+}
+
+.card-like {
+  width: 30px;
+}
+
+.card-clock-info {
+  float: right;
+}
+
+.card-clock {
+  width: 28px;
+  vertical-align: middle;
+  fill: #000000;
+}
+
+.card-time {
+  font-size: 18px;
+  color: #000000;
+  vertical-align: middle;
+  margin-left: 1px;
+}
+
+/* Tayangan Bulan Depan */
+.bulan-depan {
+  padding: 8rem 7% 1.4rem;
+}
+
+.bulan-depan h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 3rem;
+  margin-bottom: 1rem;
+}
+
+.bulan-depan h2 span {
+  color: red;
+}
+
+.bulan-depan p {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 70rem;
+  margin: auto;
+  font-weight: 380;
+  line-height: 1.7;
+}
+
+.bulan-depan .container {
+  font-family: "blank ops one", cursive;
+  overflow: hidden;
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.bulan-depan .slide {
+  height: 80vh;
+  border-radius: 20px;
+  margin: 10px;
+  cursor: pointer;
+  color: red;
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  transition: all 0.7s ease-in-out;
+  filter: blur(4px);
+}
+
+.bulan-depan .slide h3 {
+  position: absolute;
+  font-size: clamp(2rem, 5vw, 4rem);
+  bottom: 15px;
+  right: 15px;
+  margin: 0;
+  opacity: 0;
+  background-color: #e3fdf5;
+  background-image: linear-gradient(-225deg, red 0%, #ffe6fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.slide.active {
+  flex: 20;
+  filter: blur(0px);
+}
+
+.slide.active h3 {
+  opacity: 1;
+  transition: opacity 0.3s ease-in 0.4s;
+}
+
+/* Makanan & Minuman */
+.makanan {
+  padding: 8rem 7% 1.4rem;
+}
+
+.makanan h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 3rem;
+  margin-bottom: 1rem;
+}
+
+.makanan h2 span {
+  color: red;
+}
+
+.makanan p {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 70rem;
+  margin: auto;
+  font-weight: 380;
+  line-height: 1.7;
+}
+
+.makanan .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+  justify-content: center;
+}
+
+.makanan .row .menu-card {
+  text-align: center;
+  padding-bottom: 5rem;
+}
+
+.makanan .row .menu-card img {
+  border-radius: 20%;
+  width: 80%;
+}
+
+.makanan .row .menu-card .menu-card-title {
+  font-size: 2rem;
+  margin: 1rem auto 0.5rem;
+}
+
+.makanan .row .menu-card .menu-card-price {
+  color: greenyellow;
+  font-size: 1.1rem;
+}
+
+.makanan .row .menu-card .star {
+  font-size: 1.5rem;
+  padding-top: 0.5rem;
+  color: #ffd700;
+}
+
+/* Footer */
+footer {
+  background-color: #598234;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 7rem;
+}
+
+footer .socials {
+  padding: 1rem 0;
+}
+
+footer .socials a {
+  color: #000000;
+  margin: 1rem;
+}
+
+footer .socials a:hover,
+footer .links a:hover {
+  color: var(--primary);
+}
+
+footer .links {
+  margin-bottom: 1rem;
+}
+
+footer .links a {
+  color: #fff;
+  padding: 0.5rem 0.5rem;
+}
+
+footer .credit {
+  font-size: 0.8rem;
+}
+
+footer .credit a {
+  color: var(--bg);
+  font-weight: bold;
+}

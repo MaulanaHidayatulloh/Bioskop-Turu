@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metode Pembayaran</title>
+    <link rel="stylesheet" href="bayar.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader"></div>
+
+    <div class="judul">
+      <h1>P e m b a y a r a n</h1>
+    </div>
+
+    <form class="metode" id="paymentForm">
+      <label for="metode">Metode Pembayaran : </label>
+      <select id="metode" name="metode">
+        <option value="ovo">OVO</option>
+        <option value="gopay">Gopay</option>
+        <option value="dana">Dana</option>
+      </select>
+      <br />
+      <input class="button" type="submit" value="Pilih" />
+    </form>
+
+    <div class="container" id="detailsContainer" style="display: none">
+      <h2 class="info">
+        Scan QR Code Di Bawah Ini Untuk Pembayaran (Sesuai Nominal Total Harga)
+      </h2>
+      <div class="gambar" id="gambar">
+        <img id="paymentImage" src="" alt="Payment Image" />
+      </div>
+      <p>Total Harga: Rp. <span id="totalHarga"></span></p>
+      <form action="https://formspree.io/f/xleydnwp" method="POST">
+        <div class="selected-seats">
+          <h2>Kursi Yang Dipilih :</h2>
+          <ul id="selected-seats-list"></ul>
+        </div>
+
+        <div class="info-form">
+          <u>
+            Kirimkan Bukti Pembayaran Di bawah Ini : (Tiket Akan Dikirimkan
+            Lewat Email)
+          </u>
+        </div>
+        <form id="confirmationForm" style="display: inline-flex">
+          <label class="email" for="email">Email :</label>
+          <input
+            class="input-email"
+            type="email"
+            id="email"
+            name="email"
+            required
+          /><br />
+          <label class="kursi" for="kursi">Kursi :</label>
+          <input
+            class="kursi-text"
+            type="text"
+            id="kursi"
+            name="kursi"
+            readonly
+          />
+
+          <label class="file" for="file">Bukti Pembayaran :</label>
+          <input
+            class="input-file"
+            type="file"
+            id="file"
+            name="file"
+            accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
+            required
+          /><br />
+          <input class="kirim" type="submit" value="K I R I M" />
+        </form>
+      </form>
+    </div>
+
+    <script>
+      // pembatas
+      const selectedSeatsValue = localStorage.getItem("selectedSeats");
+      const paymentForm = document.getElementById("paymentForm");
+      const detailsContainer = document.getElementById("detailsContainer");
+      const metodePembayaran = document.getElementById("metode");
+      const gambarContainer = document.getElementById("gambar");
+      const totalHargaElement = document.getElementById("totalHarga");
+
+      paymentForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const selectedOption = metodePembayaran.value;
+        let totalHarga = 0;
+        let gambarSrc = "";
+
+        switch (selectedOption) {
+          case "ovo":
+            totalHarga = localStorage.getItem("totalHarga");
+            gambarSrc = "../img/ovo.jpg";
+            break;
+          case "gopay":
+            totalHarga = localStorage.getItem("totalHarga");
+            gambarSrc = "../img/gopay.jpg";
+            break;
+          case "dana":
+            totalHarga = localStorage.getItem("totalHarga");
+            gambarSrc = "../img/dana.jpg";
+            break;
+          default:
+            break;
+        }
+
+        totalHargaElement.textContent = totalHarga;
+        gambarContainer.innerHTML = `<img src="${gambarSrc}" alt="Logo ${selectedOption}" width="25rem" height="23rem">`;
+        detailsContainer.style.display = "block";
+      });
+      function displaySelectedSeats() {
+        const selectedSeats = JSON.parse(localStorage.getItem("selectedSeats"));
+        const selectedSeatsList = document.getElementById(
+          "selected-seats-list"
+        );
+        if (selectedSeats && selectedSeats.length > 0) {
+          selectedSeats.forEach((seat) => {
+            const listItem = document.createElement("li");
+            listItem.textContent = seat;
+            selectedSeatsList.appendChild(listItem);
+          });
+        } else {
+          const listItem = document.createElement("li");
+          listItem.textContent = "Tidak Ada Kursi Yang Dipilih";
+          selectedSeatsList.appendChild(listItem);
+        }
+      }
+
+      document.getElementById("kursi").value = selectedSeatsValue;
+
+      displaySelectedSeats();
+
+      // Loader
+      window.addEventListener("load", () => {
+        const loader = document.querySelector(".loader");
+
+        loader.classList.add("loader-hidden");
+
+        loader.addEventListener("transitionend", () => {
+          document.body.removeChild("loader");
+        });
+      });
+    </script>
+  </body>
+</html>

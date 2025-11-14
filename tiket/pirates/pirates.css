@@ -1,0 +1,138 @@
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: linear-gradient(pink, #0f4262);
+}
+
+.container {
+  padding: 1px;
+  background-color: pink;
+}
+
+.container .judul {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.65rem;
+  text-align: center;
+}
+
+.container .info {
+  font-size: 1rem;
+  text-align: center;
+  color: green;
+}
+
+.container .info h1 {
+  text-align: right;
+  color: #000000;
+  font-size: 4rem;
+  position: relative;
+  margin-right: 2rem;
+  margin-bottom: -5.5rem;
+  top: -7rem;
+}
+
+.layar {
+  display: flex;
+  padding: 0.7rem;
+  margin: 1rem;
+  background-color: #fff;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* Gaya untuk label checkbox */
+.a,
+.b,
+.c,
+.d,
+.e,
+.f,
+.g,
+.h,
+.i,
+.j {
+  display: inline-flex;
+  margin-top: 1.5rem;
+}
+
+.a,
+.b {
+  margin-top: 4rem;
+}
+
+.a,
+.c,
+.e,
+.g,
+.i {
+  margin-left: 7rem;
+}
+
+.b,
+.d,
+.f,
+.h,
+.j {
+  margin-left: 15rem;
+}
+
+.checkbox-container {
+  margin: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Gaya untuk checkbox (sembunyikan default checkbox) */
+.checkbox-container input[type="checkbox"] {
+  display: none;
+}
+
+/* Gaya untuk tampilan custom checkbox */
+.custom-checkbox {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #000000;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.custom-checkbox p {
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* Gaya untuk tampilan custom checkbox yang dipilih */
+.custom-checkbox.checked {
+  background-color: #333;
+}
+
+/* bottom-bar */
+.bottom-bar {
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  display: flex;
+}
+
+.bottom-bar .total-harga {
+  font-size: 3.5rem;
+  color: #000000;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.bottom-bar .button {
+  height: 5.5rem;
+  width: 25rem;
+  font-size: 4rem;
+  border-radius: 10px;
+  margin-left: 13rem;
+  cursor: pointer;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pemilihan Waktu</title>
+    <link rel="stylesheet" href="waktu.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader"></div>
+
+    <div class="judul">
+      <h1>Pilih Waktu Yang Kamu Inginkan :</h1>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option1" name="options" value="Pukul 07:00" />
+      <label for="option1"></label>
+      <span>07:00</span>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option2" name="options" value="Pukul 10:00" />
+      <label for="option2"></label>
+      <span>10:00</span>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option3" name="options" value="Pukul 13:00" />
+      <label for="option3"></label>
+      <span>13:00</span>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option4" name="options" value="Pukul 16:00" />
+      <label for="option4"></label>
+      <span>16:00</span>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option5" name="options" value="Pukul 19:00" />
+      <label for="option5"></label>
+      <span>19:00</span>
+    </div>
+
+    <div class="radio-container">
+      <input type="radio" id="option6" name="options" value="Pukul 22:00" />
+      <label for="option6"></label>
+      <span>22:00</span>
+    </div>
+
+    <div class="bottom">
+      <button class="button" onclick="showSelectedOption()">Lanjut</button>
+    </div>
+
+    <script>
+      function showSelectedOption() {
+        const options = document.getElementsByName("options");
+        let selectedOption = "";
+        for (let i = 0; i < options.length; i++) {
+          if (options[i].checked) {
+            selectedOption = options[i].value;
+            break;
+          }
+        }
+
+        if (selectedOption !== "") {
+          alert("Anda memilih : " + selectedOption);
+          // Encode the selectedOption to make it URL-safe
+          const encodedSelectedOption = encodeURIComponent(selectedOption);
+          // Redirect to joker.html with the selected time as a URL parameter
+          window.location.href = `endgame.html?time=${encodedSelectedOption}`;
+        } else {
+          alert("Anda harus memilih salah satu waktu.");
+        }
+      }
+
+      // Loader
+      window.addEventListener("load", () => {
+        const loader = document.querySelector(".loader");
+
+        loader.classList.add("loader-hidden");
+
+        loader.addEventListener("transitionend", () => {
+          document.body.removeChild("loader");
+        });
+      });
+    </script>
+  </body>
+</html>

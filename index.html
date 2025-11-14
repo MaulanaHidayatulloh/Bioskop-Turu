@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biokop Turu</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Father Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <!-- Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+
+    <!-- Loader -->
+    <div class="loader"></div>
+
+    <!-- NavBar -->
+    <nav class="navbar">
+      <a href="" class="navbar-logo"
+        >Bioskop<span> Turu </span><span> <i data-feather="film"></i></span>
+      </a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#saat-ini">Tayangan Saat Ini</a>
+        <a href="#bulan-depan">Tayangan Bulan Depan</a>
+        <a href="#makanan">Makanan & Minuman</a>
+        <a href="login/login.html" class="login"><b>Login</b></a>
+      </div>
+    </nav>
+
+    <!-- Home -->
+    <section class="home" id="home">
+      <main class="content">
+        <h1>Selamat Datang di <span>Bioskop Turu</span></h1>
+        <p>Tempat Untuk Menonton Film Terkini & Terpopuler</p>
+        <div class="swiper">
+          <div class="slides">
+            <span id="slide-1"></span>
+            <span id="slide-2"></span>
+            <span id="slide-3"></span>
+
+            <div class="gambar-utama">
+              <img src="img/swiper/ironman3.jpg" alt="" />
+              <img src="img/swiper/end.jpg" alt="" />
+              <img src="img/swiper/saw.jpg" alt="" />
+            </div>
+          </div>
+
+          <!-- navigasi -->
+          <div class="navigation">
+            <a href="#slide-1">1</a>
+            <a href="#slide-2">2</a>
+            <a href="#slide-3">3</a>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- Tayangan saat ini -->
+    <section
+      id="saat-ini"
+      class="saat-ini"
+      data-aos="fade-down"
+      data-aos-duration="1000"
+    >
+      <h2><span>Tayangan </span>saat Ini</h2>
+      <p>Berikut film yang sedang tayang saat ini :</p>
+      <p>(Silakan Pilih Film Yang Anda Sukai)</p>
+
+      <section class="cards">
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">122 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+          <a href="login/login.html">
+            <div
+              class="card-img-hover"
+              style="background-image: url(img/SaatIni/joker.jpg)"
+            ></div>
+          </a>
+          
+          <div class="deskripsi">
+            film Joker merupakan yang berkisah soal kehidupan Arthur Fleck,
+            seorang badut pesta yang hidup berdua dengan ibunya yang
+            sakit-sakitan dan miskin. Dalam film Joker, Arthur Fleck adalah
+            orang malang yang berusaha mencari jati diri di Kota Gotham. tujuan
+            hidup Fleck ialah membuat orang tertawa. Selain berprofesi sebagai
+            badut, Fleck juga menjalani pekerjaan sebagai komika pada malam
+            hari. Namun, di kehidupan malangnya, komedi yang kerap dikeluarkan
+            Fleck justru menjadi bumerang bagi kehidupannya sendiri. Pada satu
+            waktu, Fleck merasa kesal dan hina lantaran terus dijadikan bahan
+            tertawaan hingga pada akhirnya ia memutuskan untuk merencanakan
+            sebuah kejahatan.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title">J O K E R</h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">181 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+            <a href="login/login.html">
+              <div
+                class="card-img-hover"
+                style="background-image: url(img/SaatIni/endgame.jpg)"
+              ></div>
+            </a>
+          </div>
+          <div class="deskripsi">
+            Film Avengers: Endgame merupakan sekuel terakhir dari rangkaian film The Avengers yang berada dalam timeline Marvel Cinematic Universe atau MCU. Film ini menceritakan peristiwa yang terjadi dalam rentang waktu lima tahun berselang dari film sebelumnya, Avengers: Infinity War. Pada Avengers: Infinity War, dikisahkan bahwa setengah populasi dunia hilang karena ulah Thanos.
+            Saat para Avengers hampir berhasil membuat infinity gauntlet seperti milik Thanos, Nebula dari masa lalu yang masih memihak Thanos menggunakan mesin waktu tersebut dan menghancurkan rencana para Avengers. Thanos dari masa lalu pun kemudian datang ke masa tersebut dan kembali berhadapan dengan para Avengers. Pertarungan besar pun terjadi. Thanos mengerahkan semua pasukannya.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title">Avengers: Endgame</h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">141 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+          <a href="login/login.html">
+            <div
+              class="card-img-hover"
+              style="background-image: url(img/SaatIni/fast-x.jpg)"
+            ></div>
+          </a>
+
+          <div class="deskripsi">
+            Roman didampingi oleh Han, Tej dan Ramsey mendapatkan misi dari The Agency, badan rahasia milik pemerintah yang sudah bekerja sama dengan Dom dan lainnya. The Agency ini menugaskan para kru yang dipimpin oleh Roman untuk masuk dalam misi rahasia.
+            tim tersebut harus terbang ke Roma untuk melancarkan aksinya. Roman dan Han pun mengendarai mobil dan mengejar target di jalanan. Sementara itu, Tej dan Ramsey memantau dari kejauhan, berperan sebagai navigator untuk memastikan misi berjalan aman.
+            Dom dan Letty memutuskan menyusul Roman dan lainnya karena anggotanya telah dijebak oleh seseorang misterius. Beberapa waktu kemudia, para kru yang sedang menjalankan tugas menyadari bahwa target berisi bom aktif. Bom dengan ukuran besar itu bisa meledakkan kota dan mengancam banyak nyawa.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title">Fast X</h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">129 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+          <a href="login/login.html">
+            <div
+              class="card-img-hover"
+              style="background-image: url(img/SaatIni/pirates.jpg)"
+            ></div>
+          </a>
+
+          <div class="deskripsi">
+            cerita ini berpusat pada dua sosok karakter baru, yakni Henry Turner dan Carina Smyth. Mundur ke belakang, sembilan tahun sebelumnya diceritakan bahwa Henry kecil bertekad untuk membebaskan kutukan yang menimpa sang ayah yang terjebak di kapal Flying Dutchman. Satu-satunya cara untuk melepaskan kutukan itu adalah dengan senjata Trisula milik dewa laut Poseidon. Singkat cerita, keduanya bertemu dengan Jack hingga menjadi tim yang kompak dengan misinya masing-masing. 
+            Perjalanan mereka pun bukan tanpa hambatan. Kapten Salazar ternyata menyimpan dendam terhadap Jack. Salazar dan kru kapalnya terkena kutukan setelah terperangkap Jack muda ke area segitiga iblis. Kapal mereka tenggelam dan menjadi hantu laut. Akibatnya, Salazar dan awak kapalnya tidak bisa menginjak daratan. Hanya kompas di tangan Jack lah yang bisa mematahkan kutukan itu.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title"><span>Pirates of the Caribbean: Dead Men Tell No Tales</span></h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">130 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+          <a href="login/login.html">
+            <div
+              class="card-img-hover"
+              style="background-image: url(img/SaatIni/kkn.jpg)"
+            ></div>
+          </a>
+
+          <div class="deskripsi">
+            Film KKN di Desa Penari: Luwih Dowo Luwih Medeni diawali dengan adegan baru, ketika ibu Widya berpesan kepada putrinya itu sebuah pepatah jawa.
+            Meski berat, Widya pun berusaha meminta izin kepada ibunya untuk berangkat menuju tempat KKNnya tersebut. Selanjutnya Widya, Nur, Ayu, Bima, Anton dan Wahyu pun berangkat ke lokasi KKN yang disebut dengan desa Penari tersebut. Lokasi yang tidak pernah mereka sangka akan berujung malapetaka. 
+            Sesampainya di sana berbagai kejadian aneh dan mistis pun kerap terjadi. Mengikuti perjalanan KKN mereka, penampakan sosok penari dan suara gamelan pun kerap muncul. 
+            Hal buruk pun terus terjadi ketika salah satu diantara mereka terlibat perjanjian dengan jin. Hingga akhirnya mereka terjebak di dalam desa angker tersebut dan tak bisa kembali. Perseteruan pun terjadi di antara mereka.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title">KKN di Desa Penari</h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+              <i class="bi bi-star"></i>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-info-hover">
+            <svg class="card-like" viewBox="0 0 24 24">
+              <path
+                fill="#000000"
+                d="M12.1,18.55L12,18.65L11.89,18.55C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,5 7.5,5C9.04,5 10.54,6 11.07,7.36H12.93C13.46,6 14.96,5 16.5,5C18.5,5 20,6.5 20,8.5C20,11.39 16.86,14.24 12.1,18.55M16.5,3C14.76,3 13.09,3.81 12,5.08C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.41 2,8.5C2,12.27 5.4,15.36 10.55,20.03L12,21.35L13.45,20.03C18.6,15.36 22,12.27 22,8.5C22,5.41 19.58,3 16.5,3Z"
+              />
+            </svg>
+            <div class="card-clock-info">
+              <svg class="card-clock" viewBox="0 0 24 24">
+                <path
+                  d="M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M11,14H13V8H11M15,1H9V3H15V1Z"
+                />
+              </svg>
+              <span class="card-time">121 Menit</span>
+            </div>
+          </div>
+
+          <div class="card-img"></div>
+          <a href="login/login.html">
+            <div
+              class="card-img-hover"
+              style="background-image: url(img/SaatIni/Sewu_Dino.jpg)"
+            ></div>
+          </a>
+
+          <div class="deskripsi">
+            Ditengah kesulitan ekonomi, Sri diterima bekerja untuk keluarga Atmojo dengan bayaran yang tinggi, karena keunikan yang ia miliki, yaitu lahir pada hari Jumat Kliwon. Bersama Erna dan Dini, mereka dibawa ke sebuah gubuk tersembunyi di tengah hutan. Di gubuk tersebut, Sri, Erna, dan Dini bertugas untuk memandikan Dela Atmojo, cucu dari Mbah Karsa Atmojo yang tidak sadarkan diri karena kutukan santet Sewu Dino, salah satu santet yang paling mengerikan. Mereka tidak bisa lari dari gubuk tersebut karena terikat perjanjian mistis dengan Mbah Karsa Atmojo, dan mereka harus selesaikan ritual sampai hari ke 1000. Jika melanggar, kematian menanti mereka.
+          </div>
+
+          <div class="card-info">
+            <span class="card-price"
+              ><b><i>Rp 50.0000</i></b></span
+            >
+            <h3 class="card-title">Sewu Dino</h3>
+            <div class="star">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+              <i class="bi bi-star"></i>
+            </div>
+          </div>
+        </article>
+      </section>
+    </section>
+
+    <!-- Tayangan Bulan Depan -->
+    <section
+      id="bulan-depan"
+      class="bulan-depan"
+      data-aos="fade-down"
+      data-aos-duration="1000"
+    >
+      <h2><span>Tayangan </span>Bulan Depan</h2>
+      <p>Berikut film yang akan tayang bulan depan :</p>
+      <p>(Selamat Menunggu)</p>
+
+      <div class="container">
+
+        <div class="slide" style="background-image: url(img/BulanDepan/spiderman.jpg);">
+          <h3>Spider-Man: No Way Home</h3>
+        </div>
+
+        <div class="slide" style="background-image: url(img/BulanDepan/avatar.jpg);">
+          <h3>Avatar: The Way of Water</h3>
+        </div>
+
+        <div class="slide" style="background-image: url(img/BulanDepan/ironman3.jpg);">
+          <h3>Iron Man 3</h3>
+        </div>
+
+        <div class="slide" style="background-image: url(img/BulanDepan/saw.jpg);">
+          <h3>Saw X</h3>
+        </div>
+
+        <div class="slide" style="background-image: url(img/BulanDepan/transformers.jpg);">
+          <h3>Transformers: Rise of the Beasts</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Makanan & Minuman -->
+    <section
+      id="makanan"
+      class="makanan"
+      data-aos="fade-down"
+      data-aos-duration="1000"
+    >
+      <h2><span>Makanan & </span>Minuman</h2>
+      <p>Berikut Makanan & Minuman Yang Kami Jual</p>
+      <p>(Hanya Sebagai Informasi/Tidak Bisa Dibeli Secara Online)</p>
+
+      <div class="row">
+        <div class="menu-card">
+          <img src="img/makanan-minuman/pop-corn.jpg" alt="pop-corn" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Pop Corn ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 40.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/fanta.jpg" alt="fanta" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Fanta ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 25.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/burger.jpg" alt="burger" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Burger ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 35.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/coca-cola.jpg" alt="coca-cola" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Coca Cola ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 25.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/hot-dog.jpg" alt="hot-dog" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Hot Dog ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 32.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/pepsi.jpg" alt="pepsi" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Pepsi ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 25.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/sistagor.png" alt="sistagor" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Sistagor ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 38.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="img/makanan-minuman/sprite.jpg" alt="sprite" class="menu-card-img" />
+          <h3 class="menu-card-title">~ Sprite ~</h3>
+          <h5 class="menu-card-price">Harga : Rp 25.000</h5>
+          <div class="star">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Start -->
+    <footer>
+      <div class="socials">
+        <a href="https://instagram.com/maulana__x3?igshid=MzNlNGNkZWQ4Mg=="
+          ><i data-feather="instagram"></i
+        ></a>
+        <a href="https://www.facebook.com/"><i data-feather="facebook"></i></a>
+        <a href="https://twitter.com/"><i data-feather="twitter"></i></a>
+        <a href="https://www.youtube.com/"><i data-feather="youtube"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#saat-ini">Tayangan Saat Ini</a>
+        <a href="#bulan-depan">Tayangan Bulan Depan</a>
+        <a href="#makanan">Makanan & Minuman</a>
+      </div>
+
+      <div class="credit">
+        <p>
+          Created by
+          <a href="https://instagram.com/maulana__x3?igshid=MzNlNGNkZWQ4Mg=="
+            >Maulana Hidayatulloh Mujanah</a
+          >
+          | &copy; 2023.
+        </p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Father Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+
+  </body>
+</html>
